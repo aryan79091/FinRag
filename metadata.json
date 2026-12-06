@@ -1,0 +1,6 @@
+{
+  "name": "FinRAG Studio",
+  "description": "Financial Report Q&A Agent, RAG Pipeline Lab, and Retrieval Quality Evaluation Suite for Indian Listed Companies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
